@@ -11,3 +11,7 @@ Developed an interactive HR Analytics Dashboard using Microsoft Power BI to anal
 Created a centralized HR reporting dashboard that helps visualize workforce trends, identify employees requiring career progression or retirement consideration, and support data-driven HR decision-making.
 
 **Skills & Tools:** Microsoft Power BI, Data Visualization, HR Analytics, KPI Reporting, Dashboard Development, Data Analysis
+
+[click here to go to dashboard](Power BI HR Dashboard.pbix)
+
+![Dashboard Preview](home-hr-dashboard.png)
