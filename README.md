@@ -14,4 +14,4 @@ Created a centralized HR reporting dashboard that helps visualize workforce tren
 
 [click here to go to dashboard](Power-BI-HR-Dashboard.pbix)
 
-![Dashboard Preview](home-hr-dashboard.png)
+![Dashboard Preview](action-hr-dashboard.png)
